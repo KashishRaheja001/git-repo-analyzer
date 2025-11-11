@@ -1,0 +1,15 @@
+langgraph 
+langchain-core
+langchain
+langchain-google-genai
+python-dotenv
+PyPDF
+langchain-text-splitters 
+langchain-community
+faiss-cpu
+langgraph
+typing
+fastapi 
+uvicorn
+pytest
+numpy
