@@ -13,3 +13,5 @@ fastapi
 uvicorn
 pytest
 numpy
+streamlit
+pandas
