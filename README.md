@@ -204,8 +204,6 @@ pytest
 - [ ] Batch repository analysis
 - [ ] API endpoint for programmatic access
 
-## License
-
 ## Contributing
 
 Contributions are welcome! Please feel free to submit pull requests or open issues.
