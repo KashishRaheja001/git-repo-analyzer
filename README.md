@@ -206,16 +206,9 @@ pytest
 
 ## License
 
-[Add your license here]
-
 ## Contributing
 
 Contributions are welcome! Please feel free to submit pull requests or open issues.
 
-## Author
-
-[Add your name/organization here]
-
----
 
 Built with ❤️ using LangGraph and Streamlit
